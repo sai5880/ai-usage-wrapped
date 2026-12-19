@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Usage Wrapped 2026</title>
-<meta name="description" content="A Spotify Wrapped-style recap of a developer's AI usage year across three machines, shown as tappable story cards with big numbers and twinkling stars.">
+<title>2026 Wrapped</title>
+<meta name="description" content="A Spotify Wrapped-style recap of a developer's 2026: commits shipped, days coded, streaks, and AI usage - shown as tappable story cards with big numbers and twinkling stars.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -70,7 +70,7 @@ button:focus-visible{outline:3px solid var(--fg,#fff);outline-offset:3px}
 <body>
 <div class="stage">
   <div class="bars" id="bars"></div>
-  <main class="deck" id="deck" tabindex="0" aria-label="AI Usage Wrapped 2026 story cards"></main>
+  <main class="deck" id="deck" tabindex="0" aria-label="2026 Wrapped story cards"></main>
   <button class="tap l" id="tl" aria-label="Previous card"></button>
   <button class="tap r" id="tr" aria-label="Next card"></button>
   <div class="nav">
@@ -86,16 +86,21 @@ const WHO = { name: "Sai Kiran", year: 2026 };
 
 // c = card color, t = text color, s = star color
 const STATS = [
-  { kind:"hello", kick:"Everyone's making a recap,", big:"so I made one.", note:"My 2026 AI usage, wrapped.", c:"#2433ff", t:"#fffdf6", s:"#ffe14d" },
-  { big:"409", size:"s", lab:"sessions", note:"Across machine 1, 2 and 3, all year long.", chips:["290 on machine 1","65 on machine 2","54 on machine 3"], c:"#ffe14d", t:"#14123b", s:"#2433ff" },
+  { kind:"hello", kick:"Everyone's making a recap,", big:"so I made one.", note:"My 2026, wrapped.", c:"#2433ff", t:"#fffdf6", s:"#ffe14d" },
+  { big:"881", size:"s", lab:"commits in 2026", note:"Pushed to GitHub as sai5880.", c:"#ffe14d", t:"#14123b", s:"#2433ff" },
+  { big:"120", lab:"days I shipped code", note:"Across 10 months of the year.", c:"#ff6fb5", t:"#14123b", s:"#fffdf6" },
+  { big:"78", lab:"repos in 2026", note:"50 private, 28 public. Every one started this year.", c:"#6ff0c0", t:"#14123b", s:"#2433ff" },
+  { big:"Python", size:"s", lab:"top language", note:"20 repos. TypeScript close behind at 16.", c:"#14123b", t:"#ffe14d", s:"#ff6fb5" },
+  { big:"10", lab:"day longest streak", note:"No broken chains.", c:"#ffe14d", t:"#14123b", s:"#6ff0c0" },
+  { big:"Nov", lab:"your busiest commit month", note:"208 commits. Sep 21 was your biggest day at 33.", c:"#ff6fb5", t:"#14123b", s:"#ffe14d" },
+  { big:"409", size:"s", lab:"sessions", note:"Across machine 1, 2 and 3, all year long.", chips:["290 on machine 1","65 on machine 2","54 on machine 3"], c:"#14123b", t:"#ffe14d", s:"#ff6fb5" },
   { big:"94k", size:"s", lab:"API requests", note:"Questions fired at the models this year.", c:"#ff6fb5", t:"#14123b", s:"#fffdf6" },
   { big:"$276", lab:"bill", note:"Jul 1 to Dec 15. Every token accounted for.", c:"#14123b", t:"#ffe14d", s:"#ff6fb5" },
   { big:"23.8B", size:"s", lab:"tokens from cache", note:"Cache-hit input. Your wallet says thanks.", c:"#6ff0c0", t:"#14123b", s:"#2433ff" },
   { big:"81.5M", size:"s", lab:"tokens written", note:"Fresh output, plus 254M fresh input to go with it.", c:"#2433ff", t:"#fffdf6", s:"#6ff0c0" },
   { big:"3.5B", size:"s", lab:"SubQ tokens in 4 days", note:"Dec 16-19 on subq-savant-1.4: 2,585 requests, $0.00 billed.", c:"#ff6fb5", t:"#14123b", s:"#6ff0c0" },
   { big:"v4-pro", lab:"favorite model", note:"$137.84 of your bill. flash came second at $109.40.", c:"#ffe14d", t:"#14123b", s:"#ff6fb5" },
-  { big:"Sep", lab:"your busiest month", note:"$100.44 in a single month. Something shipped.", c:"#ff6fb5", t:"#14123b", s:"#ffe14d" },
-  { big:"3", lab:"machines in the fleet", note:"Machine 1, 2 and 3, plus a 695 MB session database.", c:"#14123b", t:"#fffdf6", s:"#ffe14d" },
+  { big:"Sep", lab:"your priciest AI month", note:"$100.44 in a single month. Something shipped.", c:"#ff6fb5", t:"#14123b", s:"#ffe14d" },
   { kind:"hello", kick:"2027 loading…", big:"More tokens.", note:"Here's to caching, cheaper models and fewer 3 a.m. deploys.", c:"#2433ff", t:"#ffe14d", s:"#fffdf6" }
 ];
 
